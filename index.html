@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <!-- Meta y fuentes añadidas-->
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title><span style="font-weight:700">SMC</span> | Finanzas Personales - Inicio</title>
+  <meta name="author" content="Matias Sureda" />
+  <meta name="description" content="Asesoría financiera personalizada por Matias Sureda - soluciones prácticas para tus finanzas.">
+  <!-- Bootstrap 5 CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+ <link rel="stylesheet" href="css/main.css">
+
+</head>
+<body>
+  <!-- Navegación principal: usa Bootstrap para el menú responsive -->
+<header>
+  <nav class="navbar navbar-expand-lg navbar-light bg-light">
+    <div class="container">
+      <a class="navbar-brand" href="index.html"><span style="font-weight:700">SMC</span> | Finanzas Personales</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu"
+              aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="sobre-mi.html">Sobre mí</a></li>
+          <li class="nav-item"><a class="nav-link" href="servicios.html">Servicios destacables</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contacto">Contacto (escribime)</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
+  <main class="container-custom" role="main">
+    <!-- Hero: estructura semántica y uso de Grid (ver CSS) -->
+    <section class="hero" aria-label="Presentación principal">
+      <div>
+        <!-- Título y subtítulo -->
+        <h1><span style="font-weight:700">SMC</span> | Finanzas Personales</h1>
+        <p class="lead">Te acompaño en tus decisiones financieras con explicaciones claras y prácticas. Soy Matías y trabajo para que gestiones mejor tu dinero.</p>
+        <!-- Llamada a la acción -->
+        <p><a class="btn btn-primary" href="servicios.html">Ver servicios</a></p>
+      </div>
+
+      <aside aria-label="Foto del asesor">
+        <img src="img/photo.jpg" alt="Foto de Sureda Matias" class="foto-circular">
+      </aside>
+    </section>
+
+    <!-- Sección de servicios usando Flexbox -->
+    <section aria-label="Servicios destacables principales">
+      <h2>Servicios destacables</h2>
+      <div class="services-grid" role="list">
+        <article class="card-service" role="listitem">
+          <h3>Planificación financiera</h3>
+          <p>Diagnóstico, objetivos y plan de acción personalizado.</p>
+        </article>
+        <article class="card-service" role="listitem">
+          <h3>Inversiones y cartera</h3>
+          <p>Asesoramiento en construcción y seguimiento de cartera.</p>
+        </article>
+        <article class="card-service" role="listitem">
+          <h3>Educación financiera</h3>
+          <p>Talleres y mentorías para mejorar decisiones cotidianas.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contacto (escribime) rápido (formulario simple) -->
+    <section id="contacto" aria-label="Contacto (escribime)">
+      <h2>Contacto (escribime)</h2>
+      <!-- Formulario -->
+      <form class="form-contact" action="#" method="post">
+        <input class="form-control" type="text" name="nombre" placeholder="Tu nombre" required>
+        <input class="form-control" type="email" name="email" placeholder="Tu email" required>
+        <textarea class="form-control" name="mensaje" rows="4" placeholder="Tu mensaje"></textarea>
+        <div>
+          <button class="btn btn-outline-primary" type="submit">Enviar</button>
+        </div>
+      </form>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container container-custom">
+      <p>© 2025 <span style="font-weight:700">SMC</span> | Finanzas Personales</p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS: necesario para el navbar responsive (burger) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
